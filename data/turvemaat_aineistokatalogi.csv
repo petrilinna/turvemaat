@@ -1,0 +1,39 @@
+﻿nimi;tuottaja;kategoria;teema;aineistotyyppi;ajantasaisuus;saatavuus;metatieto_url;katselu_url;download_url;kuvaus;kaytetty_qgis_paketissa
+Maaperä 1:200 000 (maalajit);GTK;maaperä;maaperäluokitus;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/maapera_200k.html;https://hakku.gtk.fi/fi/locations?id=3;https://gtkdata.gtk.fi/arcgis/services/GTKWMS/GTKWMS/MapServer/WMSServer?;Maaperäkartta 1:200 000, maalajit.;TOSI
+Kartoitetut suoalueet;GTK;turvemaat;maaperäluokitus;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/tutkitut_turvealueet.html;https://hakku.gtk.fi/fi/locations?id=104;https://gtkdata.gtk.fi/arcgis/services/GTKWMS/GTKWMS/MapServer/WMSServer?;;
+Suotyypit ja turvekankaat;GTK;turvemaat;maaperäluokitus;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/suotyypit_ja_turvekankaat.html;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;Suotyypit ja turvekankaat;TOSI
+Soiden ja turvemaiden ravinteisuustaso;GTK;turvemaat;ravinteet;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/soiden_ja_turvemaiden_ravinteisuustaso.html;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;Soiden ja turvemaiden ravinteisuustaso;TOSI
+Soiden luonnontilaisuusluokitus;GTK;turvemaat;luonnontilaisuus;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/soiden_luonnontilaisuusluokitus.html;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;Soiden luonnontilaisuusluokitus;
+Turvemaiden alueellinen hiilivarasto;GTK;turvemaat;hiilenmäärä;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/turvemaiden_alueellinen_hiilivarasto_tn_c_km.html;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;;TOSI
+Turvetuotantoalueiden maanpeite;GTK;turvemaat;maanpeite;WMS;;rajapinta;https://tupa.gtk.fi/paikkatieto/meta/turvetuotantoalueiden_maanpeite.html;https://hakku.gtk.fi/fi/locations?id=231;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;Turvetuotantoalueiden maanpeite;TOSI
+Rahkasammalen korjuukohteet;GTK;turvemaat;rahkasammal;karttapalvelu;;;https://tupa.gtk.fi/paikkatieto/meta/rahkasammalen_korjuukohteet.html;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;Rahkasammalen korjuukohteet;TOSI
+Potentiaaliset rahkasammalen korjuukohteet;GTK;turvemaat;rahkasammal;karttapalvelu;;;https://tupa.gtk.fi/paikkatieto/meta/potentiaaliset_rahkasammalen_korjuukohteet.html;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;https://gtkdata.gtk.fi/arcgis/services/Rajapinnat/GTK_Maapera_WMS/MapServer/WMSServer?;Potentiaaliset rahkasammalen korjuukohteet;TOSI
+Valuma-alueet;SYKE;hydrologia;valuma-alueet;karttapalvelu;;;https://gtkdata.gtk.fi/ArcGIS/rest/services/Turvevarat/Valuma_alueet101SDE2/MapServer/;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;;Valuma-alueet.;
+Happamat sulfaattimaat;GTK;maaperä;maaperäluokitus;karttapalvelu;;;https://gtkdata.gtk.fi/ArcGIS/rest/services/Turvevarat/HasuGrid18032016/MapServer;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;;Happamat sulfaattimaat.;
+Maaperä;GTK;maaperä;maaperäluokitus;karttapalvelu;;;;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;;Maaperä.;
+Varjostettu korkeusmalli;GTK;taustadata;korkeusmalli;karttapalvelu;;;;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;;Varjostettu korkeusmalli.;TOSI
+Kiinteistörajat ja -tunnukset;GTK;taustadata;kiinteistöt;karttapalvelu;;;;https://gtkdata.gtk.fi/turvevarojen_tilinpito/;;Kiinteistörajat ja -tunnukset.;
+Turvetuotantoalueet;SYKE;turvemaat;turvetuotanto;ladattava aineisto;;lataus;https://ckan.ymparisto.fi/dataset/turvetuotantoalueet-ja-niiden-jalkikaytto;;https://wwwd3.ymparisto.fi/d3/gis_data/spesific/turvetuotantoalueet.zip;Turvetuotantoalueiden rajaukset;TOSI
+Ydinalueet;Satakuntaliitto;suunnittelu;suunnittelu;;;;;;;;TOSI
+Kehitettävät käytävät;Satakuntaliitto;suunnittelu;suunnittelu;;;;;;;;TOSI
+Käytävät;Satakuntaliitto;suunnittelu;suunnittelu;;;;;;;;TOSI
+Satakunnan suojelualueiden luontoselvitys;Satakuntaliitto;suojelualueet;suojelualueet;;;;;;;;TOSI
+Soiden ojitustilanne;SYKE;turvemaat;ojitus;ladattava aineisto;;lataus;https://ckan.ymparisto.fi/dataset/soiden-ja-kivennaismaiden-ojitustilanne;;https://wwwd3.ymparisto.fi/d3/gis_data/spesific/Ojitustilanne.zip;Ojitettujen soiden rasteri;
+Suotyypit;SYKE;turvemaat;luontotyypit;ladattava aineisto;;lataus;https://ckan.ymparisto.fi/dataset/suotyypit-ja-turvekankaat;;;Suotyyppikartoitus;
+Korkeusmalli 2m;Maanmittauslaitos;topografia;korkeusmalli;raster;;rajapinta;https://www.maanmittauslaitos.fi/ortokuvien-ja-korkeusmallien-kyselypalvelu/tekninen-kuvaus;;;DEM 2m;
+Laserkeilaus;Maanmittauslaitos;topografia;lidar;pointcloud;;rajapinta;https://www.maanmittauslaitos.fi/laserkeilausaineistot;;;LiDAR pistepilvi;
+Maastotietokanta;Maanmittauslaitos;topografia;peruskartta;vector;;rajapinta;https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/aineistot-ja-rajapinnat/maastotiedot-ja-niiden-hankinta;;;Maastotietokanta;
+Ortoilmakuva;Maanmittauslaitos;taustadata;ilmakuva;raster;;rajapinta;https://www.maanmittauslaitos.fi/kartat-ja-paikkatieto/aineistot-ja-rajapinnat/tuotekuvaukset/ortokuva;;;Ortokuvat;
+Uomaverkosto;SYKE;hydrologia;vesistöt;vector;;rajapinta;https://ckan.ymparisto.fi/dataset/syke-hydrografia-wms;https://paikkatiedot.ymparisto.fi/geoserver/inspire_hy/wms?service=WMS&version=1.3.0&request=GetCapabilities;;Uomaverkosto;TOSI
+Valuma-aluejako;SYKE;hydrologia;valuma-alueet;vector;;rajapinta;https://ckan.ymparisto.fi/dataset/syke-hydrografia-wms;https://paikkatiedot.ymparisto.fi/geoserver/inspire_hy/wms?service=WMS&version=1.3.0&request=GetCapabilities;;Valuma-alueet;
+Pohjavesialueet;SYKE;hydrologia;pohjavesi;WMS;;rajapinta;https://ckan.ymparisto.fi/dataset/pohjavesialueet;https://paikkatiedot.ymparisto.fi/geoserver/inspire_ge/wms?service=WMS&version=1.3.0&request=GetCapabilities;https://wwwd3.ymparisto.fi/d3/gis_data/spesific/pohjavesialueet.zip;Pohjavesialueet;TOSI
+Biomassa;ESA;satelliitti;biomassa;;;;https://earth.esa.int/eogateway/catalog/biomass-level-2b;;;;
+Maanpeite;SYKE;maanpeite;maanpeite;raster;;lataus;https://ckan.ymparisto.fi/dataset/syke-maanpeite-wcs;https://paikkatiedot.ymparisto.fi/geoserver/inspire_lc/wcs?service=WCS&version=1.1.0&request=GetCapabilities;;Eurooppalainen maanpeite;
+Sentinel-1 SAR;Copernicus;satelliitti;tutkasatelliitti;satelliitti;;rajapinta;https://dataspace.copernicus.eu;;;SAR data;
+Sentinel-2 L2A;Copernicus;satelliitti;optinen satelliitti;satelliitti;;rajapinta;https://dataspace.copernicus.eu;;;Sentinel optinen kuva;
+Sentinel-3;Copernicus;satelliitti;meren lämpötila;satelliitti;;rajapinta;https://dataspace.copernicus.eu;;;Sentinel 3 data;
+Sentinel-5P;Copernicus;satelliitti;ilmakehä;satelliitti;;rajapinta;https://dataspace.copernicus.eu;;;Ilmakehän kaasut;
+SoilGrids;ISRIC;maaperä;maaperärasteri;raster;;lataus;https://soilgrids.org;;;Globaali maaperä;
+Lajihavainnot;Laji.fi;biodiversiteetti;lajisto;;;aineistopyyntö;https://laji.fi;;https://info.laji.fi/etusivu/aineistopyynnot/;Lajihavainnot;
+Natura 2000;SYKE;suojelu;natura;vector;;rajapinta;https://ckan.ymparisto.fi/dataset/natura2000-alueet;https://paikkatiedot.ymparisto.fi/geoserver/inspire_ps/wms?service=WMS&version=1.3.0&request=GetCapabilities;https://wwwd3.ymparisto.fi/d3/gis_data/spesific/natura.zip;Natura-alueet;
+Suojelualueet;SYKE;suojelu;luonnonsuojelu;vector;;rajapinta;https://ckan.ymparisto.fi/dataset/luonnonsuojelu-ja-eramaa-alueet;https://paikkatiedot.ymparisto.fi/geoserver/inspire_ps/wms?service=WMS&version=1.3.0&request=GetCapabilities;https://wwwd3.ymparisto.fi/d3/gis_data/spesific/luonnonsuojelualueet_eramaa.zip;Suojellut alueet;
